@@ -2,7 +2,7 @@
 
 An end-to-end, beginner-friendly machine learning project that predicts whether an employee is likely to leave an organization (`Attrition = Yes`) or stay (`Attrition = No`) using Scikit-learn's **Voting Classifier** ensemble learning approach.
 
-All Python implementation, exploratory data analysis (EDA), preprocessing pipelines, model training, evaluation, visualizations, and inference demonstrations are contained in a single executable Jupyter Notebook: **[Employee_Attrition_Prediction.ipynb](Employee_Attrition_Prediction.ipynb)**.
+All Python implementation, exploratory data analysis (EDA), preprocessing pipelines, model training, evaluation , visualizations, and inference demonstrations are contained in  a single executable Jupyter Notebook: **[Employee_Attrition_Prediction.ipynb](Employee_Attrition_Prediction.ipynb)**.
 
 ---
 
